@@ -11,6 +11,7 @@ export default tseslint.config(
   {
     name: 'custom/ignores',
     ignores: [
+      '.tsimp/',
       'build/',
       'dist/',
       'hoge.js',
