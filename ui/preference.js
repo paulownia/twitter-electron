@@ -23,8 +23,13 @@
   const cacheClear = document.getElementById('cacheClear');
   cacheClear.addEventListener('click', async (e) => {
     e.preventDefault();
-    await api.clearCache();
-    const cacheSizeValue = await api.getCacheSize();
-    cacheSize.value = (cacheSizeValue / 1024 / 1024).toFixed(2);
+    cacheClear.disabled = true;
+    try {
+      await api.clearCache();
+      const cacheSizeValue = await api.getCacheSize();
+      cacheSize.value = (cacheSizeValue / 1024 / 1024).toFixed(2);
+    } finally {
+      cacheClear.disabled = false;
+    }
   });
 })();
