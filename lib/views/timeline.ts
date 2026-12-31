@@ -26,7 +26,7 @@ const customCSSRules = `
     src: local('Tsukushi A Round Gothic Regular'), local('Tsukushi A Round Gothic');
     font-weight: normal;
   }
-  .r-1tl8opc { font-family: 'TsukushiARoundGothic' !important }
+  body:lang(ja), [lang]:lang(ja) { font-family: 'TsukushiARoundGothic' !important }
   // a[href="/i/verified-orgs-signup"] { display: none !important }
   a[href="/i/premium_sign_up"] { display: none !important }
   a[href="/i/jf/creators/studio"] { display: none !important }
