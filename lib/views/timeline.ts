@@ -281,7 +281,7 @@ export class TimelineView {
       height: desktopSize.height,
     };
     if (desktopSize.width > 1470) {
-      bounds.width = 690;
+      bounds.width = 640;
     }
     if (desktopSize.width > 1024) {
       bounds.x = desktopSize.width - bounds.width;
